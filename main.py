@@ -1,1 +1,1 @@
-print("Hello from mac, running on linux server")
+print("Updated on mac, pulled on Lenovo")
